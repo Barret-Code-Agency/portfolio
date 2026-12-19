@@ -26,10 +26,12 @@
 </head>
 <body>
 
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
 <header class="nav">
   <a class="nav-brand" href="#top"><img src="img/barret-blanco.png" alt="Barret Code Agency" width="165" height="40"></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
-  <nav class="nav-links" id="navLinks">
+  <nav class="nav-links" id="navLinks" aria-label="Secciones">
     <a href="#casos">Casos</a>
     <a href="#contratar">Cómo contratarnos</a>
     <a href="#metodo">Método</a>
@@ -40,7 +42,7 @@
   </nav>
 </header>
 
-<main id="top">
+<main id="contenido" tabindex="-1">
 
   <section class="hero">
     <p class="eyebrow">Software para operaciones de seguridad y control</p>
@@ -52,17 +54,17 @@
       las rondas y la liquidación antes de escribir la primera línea de código.
     </p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="#casos">Ver casos de estudio</a>
+      <a class="btn btn-primary" href="https://wa.me/5491151160252?text=Hola%2C%20vi%20el%20sitio%20de%20Barret%20y%20quiero%20consultar%20por%20un%20proyecto." target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+      <a class="btn btn-ghost" href="#casos">Ver casos de estudio</a>
       <a class="btn btn-ghost" href="#contratar">Ver precios y plazos</a>
-      <a class="btn btn-ghost" href="#demo">Probar la demo sin conexión</a>
     </div>
-    <a class="shot hero-shot" href="img/cyrano-dashboard.webp" style="--shot-pos: 50% 0%"><img src="img/cyrano-dashboard.webp" alt="Dashboard de gestión de CyranoApp: horas trabajadas, ausentismo, extras y cobertura del mes" fetchpriority="high"></a>
+    <a class="shot hero-shot" href="img/cyrano-dashboard.webp" style="--shot-pos: 50% 0%"><img src="img/cyrano-dashboard.webp" alt="Dashboard de gestión de CyranoApp: horas trabajadas, ausentismo, extras y cobertura del mes" fetchpriority="high" width="1435" height="931"></a>
     <ul class="stats">
       <li><strong>24</strong><span>años operando seguridad privada antes de programarla, en la trayectoria del fundador</span></li>
       <li><strong>8</strong><span>módulos en producción en un SaaS de vigilancia</span></li>
       <li><strong>3.470</strong><span>pruebas automáticas en el SaaS de vigilancia: lógica, servidor y reglas de seguridad</span></li>
       <li><strong>97</strong><span>ítems de checklist operando sin señal en una mina</span></li>
-      <li><strong>310</strong><span>temas de capacitación servidos con control de acceso</span></li>
+      <li><strong>489</strong><span>temas de capacitación servidos con control de acceso</span></li>
       <li><strong>8</strong><span>procesos autónomos corriendo 24/7, con control manual desde un tablero</span></li>
     </ul>
   </section>
@@ -71,328 +73,356 @@
     <h2>Casos de estudio</h2>
     <p class="section-intro">Cada proyecto, contado como lo que fue: un problema operativo, una decisión técnica y un resultado medible.</p>
 
-    <article class="case">
+    <nav class="case-index" aria-label="Índice de casos">
+      <div>
+        <h3>Seguridad y control</h3>
+        <ul>
+          <li><a href="#caso-cyrano"><strong>CyranoApp</strong><span>Gestión integral de vigilancia</span></a></li>
+          <li><a href="#caso-liquidacion"><strong>Liquidación y supervisión</strong><span>Horas, cobertura y nivel de servicio</span></a></li>
+          <li><a href="#caso-vehicular"><strong>Control Vehicular</strong><span>Checklist de flota sin señal</span></a></li>
+          <li><a href="#caso-aula"><strong>Aula de Seguridad</strong><span>Capacitación y certificados</span></a></li>
+          <li><a href="#caso-riesgos"><strong>Madurez en riesgos</strong><span>Autoevaluación para consultoras</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Otros desarrollos</h3>
+        <ul>
+          <li><a href="#caso-atesta"><strong>Atesta</strong><span>Registro verificable de código</span></a></li>
+          <li><a href="#caso-basquet"><strong>Torneo de básquet</strong><span>Estadísticas en vivo</span></a></li>
+          <li><a href="#caso-procesos"><strong>Procesos autónomos</strong><span>Operación 24/7 con control manual</span></a></li>
+          <li><a href="#caso-gato"><strong>Gato Tuerto</strong><span>Sitio de un restobar</span></a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <h3 class="case-group">Seguridad y control</h3>
+
+    <article class="case" id="caso-cyrano">
       <header>
         <span class="case-tag">SaaS multi-tenant</span>
-        <h3>CyranoApp: gestión integral para empresas de vigilancia</h3>
+        <h4>CyranoApp: gestión integral para empresas de vigilancia</h4>
       </header>
       <figure class="shots">
-        <a class="shot shot-main" href="img/cyrano-gerencia.webp" style="--shot-pos: 50% 65%"><img src="img/cyrano-gerencia.webp" alt="Panel de gerencia de operaciones con calendario semanal y módulos" loading="lazy"></a>
+        <a class="shot shot-main" href="img/cyrano-gerencia.webp" style="--shot-pos: 50% 65%"><img src="img/cyrano-gerencia.webp" alt="Panel de gerencia de operaciones con calendario semanal y módulos" loading="lazy" width="1443" height="850"></a>
         <div class="thumbs">
-          <a class="shot" href="img/cyrano-vigilador.webp"><img src="img/cyrano-vigilador.webp" alt="Panel del vigilador: rondas, control de vehículos, libro de actas, planillas" loading="lazy"></a>
-          <a class="shot" href="img/cyrano-actas.webp"><img src="img/cyrano-actas.webp" alt="Libro de actas por objetivo: toma y entrega de servicio, incidentes, exportación a PDF" loading="lazy"></a>
-          <a class="shot" href="img/cyrano-planillas.webp"><img src="img/cyrano-planillas.webp" alt="Planillas operativas del puesto: llaves, visitas, vehículos, correspondencia, caudales" loading="lazy"></a>
-          <a class="shot" href="img/cyrano-llaves.webp"><img src="img/cyrano-llaves.webp" alt="Planilla de control de llaves con acta de apertura y cierre de turno" loading="lazy"></a>
-          <a class="shot" href="img/cyrano-ronda.webp"><img src="img/cyrano-ronda.webp" alt="Pantalla de ronda: iniciar, finalizar, reportar novedad y boton de pánico" loading="lazy"></a>
-          <a class="shot" href="img/cyrano-capacitaciones.webp"><img src="img/cyrano-capacitaciones.webp" alt="Capacitaciones integradas: módulo de ciberseguridad con 8 temas" loading="lazy"></a>
-          <a class="shot" href="img/cyrano-lector.webp"><img src="img/cyrano-lector.webp" alt="Lector de un tema de capacitación dentro de la plataforma" loading="lazy"></a>
-          <a class="shot" href="img/cyrano-modulos.webp"><img src="img/cyrano-modulos.webp" alt="Selección de módulo al ingresar: vigilador, supervisor, administrativo, gerencia, RRHH, conductores" loading="lazy"></a>
-          <a class="shot" href="img/cyrano-2fa.webp"><img src="img/cyrano-2fa.webp" alt="Verificación en dos pasos al iniciar sesion" loading="lazy"></a>
-          <a class="shot" href="img/cyrano-portada.webp"><img src="img/cyrano-portada.webp" alt="Portada de ingreso de CyranoApp: acceso a la izquierda y marca con las banderas de Latinoamérica" loading="lazy"></a>
+          <a class="shot" href="img/cyrano-vigilador.webp"><img src="img/cyrano-vigilador.webp" alt="Panel del vigilador: rondas, control de vehículos, libro de actas, planillas" loading="lazy" width="1417" height="653"></a>
+          <a class="shot" href="img/cyrano-actas.webp"><img src="img/cyrano-actas.webp" alt="Libro de actas por objetivo: toma y entrega de servicio, incidentes, exportación a PDF" loading="lazy" width="1442" height="910"></a>
+          <a class="shot" href="img/cyrano-planillas.webp"><img src="img/cyrano-planillas.webp" alt="Planillas operativas del puesto: llaves, visitas, vehículos, correspondencia, caudales" loading="lazy" width="1456" height="534"></a>
+          <a class="shot" href="img/cyrano-llaves.webp"><img src="img/cyrano-llaves.webp" alt="Planilla de control de llaves con acta de apertura y cierre de turno" loading="lazy" width="1905" height="632"></a>
+          <a class="shot" href="img/cyrano-ronda.webp"><img src="img/cyrano-ronda.webp" alt="Pantalla de ronda: iniciar, finalizar, reportar novedad y botón de pánico" loading="lazy" width="1452" height="827"></a>
+          <a class="shot" href="img/cyrano-capacitaciones.webp"><img src="img/cyrano-capacitaciones.webp" alt="Capacitaciones integradas: módulo de ciberseguridad con 8 temas" loading="lazy" width="1447" height="943"></a>
+          <a class="shot" href="img/cyrano-lector.webp"><img src="img/cyrano-lector.webp" alt="Lector de un tema de capacitación dentro de la plataforma" loading="lazy" width="1351" height="944"></a>
+          <a class="shot" href="img/cyrano-modulos.webp"><img src="img/cyrano-modulos.webp" alt="Selección de módulo al ingresar: vigilador, supervisor, administrativo, gerencia, RRHH, conductores" loading="lazy" width="886" height="778"></a>
+          <a class="shot" href="img/cyrano-2fa.webp"><img src="img/cyrano-2fa.webp" alt="Verificación en dos pasos al iniciar sesión" loading="lazy" width="731" height="804"></a>
+          <a class="shot" href="img/cyrano-portada.webp"><img src="img/cyrano-portada.webp" alt="Portada de ingreso de CyranoApp: acceso a la izquierda y marca con las banderas de Latinoamérica" loading="lazy" width="1200" height="717"></a>
         </div>
       </figure>
       <div class="case-grid">
         <div>
-          <h4>Problema</h4>
+          <h5>Problema</h5>
           <p>Las empresas de seguridad manejan rondas, actas, control vehicular, liquidación por convenio y facturación con planillas sueltas y cuadernos. Nada se cruza, nada se audita, todo depende de una persona.</p>
         </div>
         <div>
-          <h4>Solución</h4>
+          <h5>Solución</h5>
           <p>Una plataforma con 8 módulos, 6 perfiles de usuario y más de 80 indicadores sobre un mismo modelo de datos: cada acta, ronda o novedad queda trazada, firmada y disponible para gerencia y cliente según su rol. Las rondas se validan por GPS: no se puede marcar un recorrido sin estar ahí.</p>
         </div>
-        <div>
-          <h4>Decisiones técnicas</h4>
-          <ul>
-            <li>Permisos por rol y alcance (RBAC con scopes), no por pantalla.</li>
-            <li>Libro de actas con cadena de firma verificable en el servidor.</li>
-            <li>PWA con cola de sincronización para los módulos que se usan en campo; el botón de pánico de las rondas no se cuelga sin señal y avisa a supervisión.</li>
-            <li>Cifrado AES-GCM para datos sensibles del personal, que viven en una colección aparte con acceso por rol.</li>
-            <li>Auditoría de seguridad y pentest: reglas probadas con casos adversariales, política de contenido (CSP), doble factor exigido por las reglas a los administradores y hallazgos verificados en producción.</li>
-            <li>Rediseño sin romper nada: 3.357 colores y 398 radios escritos a mano pasaron a variables de diseño sin cambio visual, y recién después se cambió la identidad.</li>
-            <li>3.470 pruebas automáticas: 2.824 de reglas de seguridad contra emulador, 407 de cliente y 239 de servidor.</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Resultado</h4>
+        <div class="case-result">
+          <h5>Resultado</h5>
           <p>En piloto con una empresa de seguridad real. Períodos de liquidación (24 a 23) y de facturación (1 a 31) modelados por separado, como exige el convenio.</p>
           <p class="case-stack">React 19 · Firebase · Cloud Functions · PWA</p>
         </div>
       </div>
+      <details class="case-tech">
+        <summary>Decisiones técnicas <span>(7)</span></summary>
+        <ul>
+          <li>Permisos por rol y alcance (RBAC con scopes), no por pantalla.</li>
+          <li>Libro de actas con cadena de firma verificable en el servidor.</li>
+          <li>PWA con cola de sincronización para los módulos que se usan en campo; el botón de pánico de las rondas no se cuelga sin señal y avisa a supervisión.</li>
+          <li>Cifrado AES-GCM para datos sensibles del personal, que viven en una colección aparte con acceso por rol.</li>
+          <li>Auditoría de seguridad y pentest: reglas probadas con casos adversariales, política de contenido (CSP), doble factor exigido por las reglas a los administradores y hallazgos verificados en producción.</li>
+          <li>Rediseño sin romper nada: 3.357 colores y 398 radios escritos a mano pasaron a variables de diseño sin cambio visual, y recién después se cambió la identidad.</li>
+          <li>3.470 pruebas automáticas: 2.824 de reglas de seguridad contra emulador, 407 de cliente y 239 de servidor.</li>
+        </ul>
+      </details>
     </article>
 
-    <article class="case">
+    <article class="case" id="caso-liquidacion">
       <header>
         <span class="case-tag">Liquidación y supervisión</span>
-        <h3>Del Excel con macros a una plataforma de horas, cobertura y supervisión</h3>
+        <h4>Del Excel con macros a una plataforma de horas, cobertura y supervisión</h4>
       </header>
       <div class="case-grid">
         <div>
-          <h4>Problema</h4>
+          <h5>Problema</h5>
           <p>En una empresa de transporte de valores, la liquidación de horas vivía en planillas con macros, una por sucursal. Extras por régimen, feriados, nocturnas y francos se calculaban a mano, la programación estaba en otro archivo y cada cierre dependía de quien lo armaba. El mismo dato se calculaba en más de un lugar.</p>
         </div>
         <div>
-          <h4>Solución</h4>
+          <h5>Solución</h5>
           <p>Una plataforma web que reemplaza esas planillas: horarios por puesto, programación por período del 24 al 23, consolidado con las reglas del convenio, cobertura y nivel de servicio por cliente con semáforo, y los archivos de carga (tramos y fichadas) en el formato que pide el sistema de la empresa. Suma supervisión con hoja de ruta por GPS, control de flota, stock y rondas.</p>
         </div>
-        <div>
-          <h4>Decisiones técnicas</h4>
-          <ul>
-            <li>Cada regla se calcula una sola vez: las horas extra salen del consolidado y se reparten entre objetivos con pesos normalizados, de modo que lo repartido suma exactamente el total.</li>
-            <li>Edición desde varios dispositivos con sincronización en vivo: si dos personas pisan la misma planilla se conserva la propia y la ajena queda respaldada con aviso. Nada se pierde en silencio.</li>
-            <li>Permisos verificados en el servidor (rol y zona como claims que leen las reglas de la base), con pruebas contra el emulador.</li>
-            <li>Asistencia a capacitaciones con respaldo verificable: el lector de credenciales contrasta cada lectura con el padrón, porque el código de barras no trae dígito verificador. Con credenciales reales identificó bien 5 de 5, en 1,6 segundos.</li>
-            <li>87 pruebas automáticas frenan cada deploy, incluida una que verifica que ningún dato personal viaje en el código publicado.</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Resultado</h4>
+        <div class="case-result">
+          <h5>Resultado</h5>
           <p>En uso real en el área de operaciones. Nació para reemplazar el Excel con macros de la liquidación y hoy suma 25 módulos, entre ellos horarios, consolidado, nivel de servicio, supervisión, vehículos y stock. El cierre del período tiene una única fuente de cálculo.</p>
           <p class="case-stack">React 19 · TypeScript · Firebase · Cloud Functions</p>
         </div>
       </div>
+      <details class="case-tech">
+        <summary>Decisiones técnicas <span>(5)</span></summary>
+        <ul>
+          <li>Cada regla se calcula una sola vez: las horas extra salen del consolidado y se reparten entre objetivos con pesos normalizados, de modo que lo repartido suma exactamente el total.</li>
+          <li>Edición desde varios dispositivos con sincronización en vivo: si dos personas pisan la misma planilla se conserva la propia y la ajena queda respaldada con aviso. Nada se pierde en silencio.</li>
+          <li>Permisos verificados en el servidor (rol y zona como claims que leen las reglas de la base), con pruebas contra el emulador.</li>
+          <li>Asistencia a capacitaciones con respaldo verificable: el lector de credenciales contrasta cada lectura con el padrón, porque el código de barras no trae dígito verificador. Con credenciales reales identificó bien 5 de 5, en 1,6 segundos.</li>
+          <li>106 pruebas automáticas frenan cada deploy, incluida una que verifica que ningún dato personal viaje en el código publicado.</li>
+        </ul>
+      </details>
     </article>
 
-    <article class="case">
+    <article class="case" id="caso-vehicular">
       <header>
         <span class="case-tag">Offline-first en mina</span>
-        <h3>Control Vehicular: checklist de flota con conexión intermitente</h3>
+        <h4>Control Vehicular: checklist de flota con conexión intermitente</h4>
       </header>
       <figure class="shots">
-        <a class="shot shot-main" href="img/cv-flota.webp" style="--shot-pos: 35% 0%"><img src="img/cv-flota.webp" alt="Dashboard de mantenimiento de flota: semáforo por vehículo de VTV, seguro, service y último control" loading="lazy"></a>
+        <a class="shot shot-main" href="img/cv-flota.webp" style="--shot-pos: 35% 0%"><img src="img/cv-flota.webp" alt="Dashboard de mantenimiento de flota: semáforo por vehículo de VTV, seguro, service y último control" loading="lazy" width="1907" height="715"></a>
         <div class="thumbs">
-          <a class="shot" href="img/cv-dashboard.webp"><img src="img/cv-dashboard.webp" alt="Métricas por vehículo: kilometraje, vencimientos, controles, costos y combustible" loading="lazy"></a>
-          <a class="shot" href="img/cv-historial.webp"><img src="img/cv-historial.webp" alt="Historial de controles con novedades por vehículo" loading="lazy"></a>
-          <a class="shot" href="img/cv-mantenimiento.webp"><img src="img/cv-mantenimiento.webp" alt="Registro de reparaciones y costos por vehículo" loading="lazy"></a>
-          <a class="shot" href="img/cv-menu.webp"><img src="img/cv-menu.webp" alt="Menú de gerencia en el teléfono: historial, flota, mantenimiento, combustible, usuarios" loading="lazy"></a>
+          <a class="shot" href="img/cv-dashboard.webp"><img src="img/cv-dashboard.webp" alt="Métricas por vehículo: kilometraje, vencimientos, controles, costos y combustible" loading="lazy" width="1204" height="882"></a>
+          <a class="shot" href="img/cv-historial.webp"><img src="img/cv-historial.webp" alt="Historial de controles con novedades por vehículo" loading="lazy" width="1212" height="772"></a>
+          <a class="shot" href="img/cv-mantenimiento.webp"><img src="img/cv-mantenimiento.webp" alt="Registro de reparaciones y costos por vehículo" loading="lazy" width="1198" height="409"></a>
+          <a class="shot" href="img/cv-menu.webp"><img src="img/cv-menu.webp" alt="Menú de gerencia en el teléfono: historial, flota, mantenimiento, combustible, usuarios" loading="lazy" width="573" height="856"></a>
         </div>
       </figure>
       <div class="case-grid">
         <div>
-          <h4>Problema</h4>
+          <h5>Problema</h5>
           <p>Vigiladores en un yacimiento minero deben inspeccionar cada vehículo antes de salir. En el punto de control no hay señal. El papel se pierde, se rompe o llega tarde.</p>
         </div>
         <div>
-          <h4>Solución</h4>
+          <h5>Solución</h5>
           <p>Aplicación instalable que guarda cada inspección en el dispositivo, la firma electrónicamente, genera el PDF y la sube sola cuando vuelve la conexión. Gerencia administra la flota y el historial desde la web.</p>
         </div>
-        <div>
-          <h4>Decisiones técnicas</h4>
-          <ul>
-            <li>IndexedDB con cola de sincronización e indicador visible del estado de red.</li>
-            <li>97 ítems en 9 secciones, porteados 1:1 del procedimiento del cliente.</li>
-            <li>Tres roles (vigilador, supervisor y gerencia) con alcance por sector, JWT y PostgreSQL detrás de una API Express.</li>
-            <li>Sesiones revocables: restablecer una contraseña cierra la sesión en todos los dispositivos (la versión del token se verifica en cada pedido).</li>
-            <li>Calendario de controles: matriz de patentes por día, con fila de día y de noche por vehículo.</li>
-            <li>Carga de combustible con consumo en km/L por vehículo (método tanque lleno) y odómetro validado contra las cargas vecinas.</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Resultado</h4>
+        <div class="case-result">
+          <h5>Resultado</h5>
           <p>En producción para una empresa de transporte de valores en un proyecto minero y en Buenos Aires: 25 usuarios activos, 12 vehículos, el control diario en papel dejó de existir. Las licencias avisan 7 días antes de vencer y bloquean el acceso si caducan. La demo de abajo reproduce el mecanismo.</p>
           <p class="case-stack">React 19 · PWA · IndexedDB · Node · PostgreSQL</p>
         </div>
       </div>
+      <details class="case-tech">
+        <summary>Decisiones técnicas <span>(6)</span></summary>
+        <ul>
+          <li>IndexedDB con cola de sincronización e indicador visible del estado de red.</li>
+          <li>97 ítems en 9 secciones, porteados 1:1 del procedimiento del cliente.</li>
+          <li>Tres roles (vigilador, supervisor y gerencia) con alcance por sector, JWT y PostgreSQL detrás de una API Express.</li>
+          <li>Sesiones revocables: restablecer una contraseña cierra la sesión en todos los dispositivos (la versión del token se verifica en cada pedido).</li>
+          <li>Calendario de controles: matriz de patentes por día, con fila de día y de noche por vehículo.</li>
+          <li>Carga de combustible con consumo en km/L por vehículo (método tanque lleno) y odómetro validado contra las cargas vecinas.</li>
+        </ul>
+      </details>
     </article>
 
-    <article class="case">
+    <article class="case" id="caso-aula">
       <header>
         <span class="case-tag">Capacitación</span>
-        <h3>Aula de Seguridad: contenido que no se puede copiar</h3>
+        <h4>Aula de Seguridad: contenido que no se puede copiar</h4>
       </header>
       <figure class="shots">
-        <a class="shot shot-main" href="img/aula-curso.webp" style="--shot-pos: 50% 0%"><img src="img/aula-curso.webp" alt="Curso inicial de vigilador: avance por tema con estado aprobado o leido" loading="lazy"></a>
+        <a class="shot shot-main" href="img/aula-curso.webp" style="--shot-pos: 50% 0%"><img src="img/aula-curso.webp" alt="Curso inicial de vigilador: avance por tema con estado aprobado o leído" loading="lazy" width="1177" height="890"></a>
         <div class="thumbs">
-          <a class="shot" href="img/aula-modulos.webp"><img src="img/aula-modulos.webp" alt="Selección de módulo: 16 módulos de capacitación con progreso por capitulo" loading="lazy"></a>
-          <a class="shot" href="img/certificado-1.webp"><img src="img/certificado-1.webp" alt="Certificado de capacitación con credencial firmada y código de verificación" loading="lazy"></a>
+          <a class="shot" href="img/aula-modulos.webp"><img src="img/aula-modulos.webp" alt="Selección de módulo de capacitación con progreso por capítulo" loading="lazy" width="1416" height="876"></a>
+          <a class="shot" href="img/certificado-1.webp"><img src="img/certificado-1.webp" alt="Certificado de capacitación con credencial firmada y código de verificación" loading="lazy" width="1287" height="910"></a>
         </div>
       </figure>
       <div class="case-grid">
         <div>
-          <h4>Problema</h4>
-          <p>Un aula virtual comun descarga el curso completo al navegador. Cualquier alumno puede extraerlo y el material, que es el activo del negocio, deja de tener valor.</p>
+          <h5>Problema</h5>
+          <p>Un aula virtual común descarga el curso completo al navegador. Cualquier alumno puede extraerlo y el material, que es el activo del negocio, deja de tener valor.</p>
         </div>
         <div>
-          <h4>Solución</h4>
+          <h5>Solución</h5>
           <p>El contenido nunca viaja al cliente entero: una Cloud Function entrega cada tema solo si la ficha del alumno tiene ese módulo comprado y habilitado. Progreso, evaluaciones y credenciales se calculan en el servidor.</p>
         </div>
-        <div>
-          <h4>Decisiones técnicas</h4>
-          <ul>
-            <li>Tiempo de lectura acreditado por latidos del servidor, no por un temporizador del navegador.</li>
-            <li>Un dispositivo activo por cuenta; el último que entra gana.</li>
-            <li>Credenciales firmadas (ES256) verificables por terceros.</li>
-            <li>Cada certificado se ancla en Bitcoin con un sello de tiempo (OpenTimestamps): prueba de que existía en esa fecha, sin depender de nuestros servidores.</li>
-            <li>Auditoría integral y pentest previos al lanzamiento, con claves de firma en Secret Manager y verificación posterior al deploy.</li>
-            <li>322 pruebas automáticas: reglas de seguridad, funciones de servidor contra emulador y lógica de cliente.</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Resultado</h4>
-          <p>16 módulos y 310 temas de contenido propio incluido un módulo completo de Principios Voluntarios y Derechos Humanos.</p>
+        <div class="case-result">
+          <h5>Resultado</h5>
+          <p>En producción, con 27 módulos y 489 temas de contenido propio: de seguridad minera, portuaria y hospitalaria a instalación de sistemas electrónicos, más un módulo completo de Principios Voluntarios y Derechos Humanos.</p>
           <p class="case-stack">React · Firebase · Cloud Functions</p>
         </div>
       </div>
+      <details class="case-tech">
+        <summary>Decisiones técnicas <span>(6)</span></summary>
+        <ul>
+          <li>Tiempo de lectura acreditado por latidos del servidor, no por un temporizador del navegador.</li>
+          <li>Un dispositivo activo por cuenta; el último que entra gana.</li>
+          <li>Credenciales firmadas (ES256) verificables por terceros.</li>
+          <li>Cada certificado se ancla en Bitcoin con un sello de tiempo (OpenTimestamps): prueba de que existía en esa fecha, sin depender de nuestros servidores.</li>
+          <li>Auditoría integral y pentest previos al lanzamiento, con claves de firma en Secret Manager y verificación posterior al deploy.</li>
+          <li>Más de 400 pruebas automáticas: reglas de seguridad, funciones de servidor contra emulador y lógica de cliente.</li>
+        </ul>
+      </details>
     </article>
 
-    <article class="case">
-      <header>
-        <span class="case-tag">Producto propio · Trazabilidad</span>
-        <h3>Atesta: registro verificable de lo que hacen los agentes en el código</h3>
-      </header>
-      <div class="case-grid">
-        <div>
-          <h4>Problema</h4>
-          <p>Cada vez más código lo escriben agentes de programación. Cuando algo sale mal, nadie puede probar qué pidió la persona, qué hizo el agente y qué cambió a mano alguien después. El historial de git no distingue autores ni resiste que se lo reescriba.</p>
-        </div>
-        <div>
-          <h4>Solución</h4>
-          <p>Un grabador que corre en la máquina del desarrollador y registra cada pedido, edición, comando y commit en un diario firmado y encadenado. Funciona en espejo al lado de GitHub, sin escribir nada dentro del repositorio del cliente, y cualquiera puede verificar el diario por su cuenta.</p>
-        </div>
-        <div>
-          <h4>Decisiones técnicas</h4>
-          <ul>
-            <li>Cada evento se firma con Ed25519 y se encadena por hash con el anterior: si se borra o se altera una línea, la verificación dice en qué archivo, en qué línea y por qué.</li>
-            <li>Atribución por línea: en cada commit separa lo que escribió el agente de lo que escribió la persona. Ante la duda cuenta como humano, para no inflar nunca lo del agente.</li>
-            <li>Alertas con reglas fijas y explicables: controles desactivados, envío de datos afuera, credenciales expuestas, borrados destructivos.</li>
-            <li>Los secretos se detectan y se reemplazan por su huella antes de grabarse.</li>
-            <li>Servidor multiempresa desde el día cero, con la tabla de eventos de solo agregar: la base rechaza modificaciones y borrados.</li>
-            <li>197 pruebas automáticas, incluidas pruebas con repositorios git reales, que corren antes de cada push.</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Resultado</h4>
-          <p>En desarrollo, con uso diario interno: el propio repositorio de Atesta se registra con Atesta. En su primer commit registrado, el diario atribuyó 680 de 819 líneas al agente, con la sesión exacta que las escribió.</p>
-          <p class="case-stack">TypeScript · Node · PostgreSQL · React 19</p>
-        </div>
-      </div>
-    </article>
-
-    <article class="case">
-      <header>
-        <span class="case-tag">Tiempo real</span>
-        <h3>Estadísticas de un torneo de básquet, jugada por jugada y en vivo</h3>
-      </header>
-      <div class="case-grid">
-        <div>
-          <h4>Problema</h4>
-          <p>Un torneo comercial de verano llevaba las estadísticas en planillas de papel. El público se enteraba del resultado al otro día y los rankings de jugadores se armaban a mano, cuando se armaban.</p>
-        </div>
-        <div>
-          <h4>Solución</h4>
-          <p>El estadístico carga desde el celular o la tablet al costado de la cancha: toca al jugador y después la jugada, sin escribir nada. El público ve el marcador, la planilla y los líderes en tiempo real, sin cuenta. La organización administra equipos, fixture, listas de buena fe y reglamento.</p>
-        </div>
-        <div>
-          <h4>Decisiones técnicas</h4>
-          <ul>
-            <li>Las jugadas se registran sin borrar nunca: una corrección anula la jugada y revierte las estadísticas, y queda el rastro.</li>
-            <li>Las reglas de la base solo aceptan un marcador que esté respaldado por la jugada que lo movió: no se puede tocar el resultado a mano.</li>
-            <li>La carga sigue funcionando si se corta la señal en el gimnasio y se sincroniza al volver.</li>
-            <li>Tres roles: administración, estadístico asignado a cada partido y público de solo lectura.</li>
-            <li>Valoración validada jugador por jugador contra la planilla oficial de un partido real.</li>
-            <li>Auditoría y pentest antes de abrir al público. 106 pruebas automáticas: 64 de lógica y 42 de reglas de seguridad contra emulador.</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Resultado</h4>
-          <p>En producción para la edición 2027. Cada toque del estadístico llega a las pantallas del público en menos de un segundo. <a href="https://torneo-comercial.web.app" target="_blank" rel="noopener">Ver el sitio del torneo</a>.</p>
-          <p class="case-stack">React 19 · TypeScript · Firebase · Tiempo real</p>
-        </div>
-      </div>
-    </article>
-
-    <article class="case">
-      <header>
-        <span class="case-tag">Automatización</span>
-        <h3>Procesos autónomos 24/7 que una persona puede tomar a mano en un click</h3>
-      </header>
-      <figure class="shots">
-        <a class="shot shot-main" href="img/bots-panel.webp" style="--shot-pos: 50% 10%"><img src="img/bots-panel.webp" alt="Tablero de operación de la flota de procesos: estado de cada uno, resultado acumulado, órdenes manuales y modo automático" loading="lazy"></a>
-      </figure>
-      <div class="case-grid">
-        <div>
-          <h4>Problema</h4>
-          <p>Dejar procesos que toman decisiones solos corriendo día y noche sin perder el control: saber en todo momento qué está haciendo cada uno, poder intervenir sin apagarlos y que un error no se repita en loop.</p>
-        </div>
-        <div>
-          <h4>Solución</h4>
-          <p>Ocho procesos que siguen una regla fija sobre cuatro activos, en dos modalidades, ejecutados por una tarea programada cada 4 horas en un entorno de prueba del exchange. Un tablero único se regenera solo cada 5 minutos y desde ahí se toma cualquier proceso a mano y se lo devuelve al automático. Cada evento llega por Telegram.</p>
-        </div>
-        <div>
-          <h4>Decisiones técnicas</h4>
-          <ul>
-            <li>Regla validada antes de correr: parámetros fijos sin optimizar, con comisiones y deslizamiento incluidos, probada en un tramo de datos que no se usó para elegirla y comparada contra no hacer nada.</li>
-            <li>Control manual sin apagar nada: una orden desde el tablero marca el proceso como manual y el automático deja de pisarlo hasta que se lo devuelve. Un bloqueo evita que un doble click mande dos órdenes.</li>
-            <li>Después de un corte de pérdidas, el proceso queda bloqueado hasta que la señal se da vuelta: no reentra en el mismo error.</li>
-            <li>El tablero avisa cuando un dato tiene más de 15 minutos, para no decidir con información vieja.</li>
-            <li>Un mismo código por modalidad, parametrizado por activo: un cambio llega a los ocho procesos sin duplicar nada.</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Resultado</h4>
-          <p>Corriendo desde agosto de 2026, con cada decisión registrada en un diario por proceso. El tablero solo se abre desde la red privada, por túnel seguro.</p>
-          <p class="case-stack">Python · ccxt · Flask · Telegram · Tailscale</p>
-        </div>
-      </div>
-    </article>
-
-    <article class="case">
+    <article class="case" id="caso-riesgos">
       <header>
         <span class="case-tag">Consultoría</span>
-        <h3>Diagnóstico de madurez en gestión de riesgos</h3>
+        <h4>Diagnóstico de madurez en gestión de riesgos</h4>
       </header>
       <div class="case-grid">
         <div>
-          <h4>Problema</h4>
-          <p>Las consultoras hacen el diagnóstico de madurez a mano: planillas, semaforos armados uno por uno, un informe que tarda días.</p>
+          <h5>Problema</h5>
+          <p>Las consultoras hacen el diagnóstico de madurez a mano: planillas, semáforos armados uno por uno, un informe que tarda días.</p>
         </div>
         <div>
-          <h4>Solución</h4>
+          <h5>Solución</h5>
           <p>Herramienta de autoevaluación sobre 11 dimensiones y 39 prácticas con 5 niveles de madurez. Devuelve matriz semáforo, radar, indicador global e informe imprimible en el momento.</p>
         </div>
-        <div>
-          <h4>Decisiones técnicas</h4>
-          <ul>
-            <li>Sin dependencias ni servidor: un archivo que corre en cualquier navegador.</li>
-            <li>Ponderación ajustable de los cumplimientos parciales.</li>
-            <li>Versión Excel con fórmulas para quien prefiere trabajar ahí.</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Resultado</h4>
+        <div class="case-result">
+          <h5>Resultado</h5>
           <p>De días a minutos. Sirve como puerta de entrada comercial: el cliente se diagnostica y la consultora llega con el informe hecho.</p>
           <p class="case-stack">HTML · JS · Excel</p>
         </div>
       </div>
+      <details class="case-tech">
+        <summary>Decisiones técnicas <span>(3)</span></summary>
+        <ul>
+          <li>Sin dependencias ni servidor: un archivo que corre en cualquier navegador.</li>
+          <li>Ponderación ajustable de los cumplimientos parciales.</li>
+          <li>Versión Excel con fórmulas para quien prefiere trabajar ahí.</li>
+        </ul>
+      </details>
     </article>
 
-    <article class="case">
+    <h3 class="case-group">Otros desarrollos</h3>
+
+    <article class="case" id="caso-atesta">
       <header>
-        <span class="case-tag">Sitio comercial</span>
-        <h3>Gato Tuerto: el sitio de un restobar que carga en dos segundos</h3>
+        <span class="case-tag">Producto propio · Trazabilidad</span>
+        <h4>Atesta: registro verificable de lo que hacen los agentes en el código</h4>
       </header>
       <div class="case-grid">
         <div>
-          <h4>Problema</h4>
-          <p>Un restobar y cafetería sin presencia propia en la web: la carta, las fotos y el contacto vivían repartidos en redes sociales, y desde el celular no había un lugar rápido para ver qué hay y escribir.</p>
+          <h5>Problema</h5>
+          <p>Cada vez más código lo escriben agentes de programación. Cuando algo sale mal, nadie puede probar qué pidió la persona, qué hizo el agente y qué cambió a mano alguien después. El historial de git no distingue autores ni resiste que se lo reescriba.</p>
         </div>
         <div>
-          <h4>Solución</h4>
+          <h5>Solución</h5>
+          <p>Un grabador que corre en la máquina del desarrollador y registra cada pedido, edición, comando y commit en un diario firmado y encadenado. Funciona en espejo al lado de GitHub, sin escribir nada dentro del repositorio del cliente, y cualquiera puede verificar el diario por su cuenta.</p>
+        </div>
+        <div class="case-result">
+          <h5>Resultado</h5>
+          <p>Servicio desplegado y en uso interno: el propio repositorio de Atesta se registra con Atesta. En su primer commit registrado, el diario atribuyó 680 de 819 líneas al agente, con la sesión exacta que las escribió.</p>
+          <p class="case-stack">TypeScript · Node · PostgreSQL · React 19</p>
+        </div>
+      </div>
+      <details class="case-tech">
+        <summary>Decisiones técnicas <span>(8)</span></summary>
+        <ul>
+          <li>Cada evento se firma con Ed25519 y se encadena por hash con el anterior: si se borra o se altera una línea, la verificación dice en qué archivo, en qué línea y por qué.</li>
+          <li>Atribución por línea: en cada commit separa lo que escribió el agente de lo que escribió la persona. Ante la duda cuenta como humano, para no inflar nunca lo del agente.</li>
+          <li>Alertas con reglas fijas y explicables: controles desactivados, envío de datos afuera, credenciales expuestas, borrados destructivos.</li>
+          <li>Los secretos se detectan y se reemplazan por su huella antes de grabarse.</li>
+          <li>Sello de tiempo de una autoridad externa (RFC 3161) cada hora: prueba de que el registro existía en esa fecha, sin depender de nuestros servidores.</li>
+          <li>El contenido con datos personales vive separado del registro firmado: se puede borrar a pedido sin romper la cadena.</li>
+          <li>Paquete de evidencia por cambio, que un tercero verifica sin conexión y sin acceso a la máquina de origen.</li>
+          <li>454 pruebas automáticas, incluidas pruebas con repositorios git reales, que corren antes de cada push.</li>
+        </ul>
+      </details>
+    </article>
+
+    <article class="case" id="caso-basquet">
+      <header>
+        <span class="case-tag">Tiempo real</span>
+        <h4>Estadísticas de un torneo de básquet, jugada por jugada y en vivo</h4>
+      </header>
+      <div class="case-grid">
+        <div>
+          <h5>Problema</h5>
+          <p>Un torneo comercial de verano que arranca su primera edición y quiere estadísticas como las de una liga: planilla completa, rankings y resultados en vivo, cargados al costado de la cancha por una sola persona.</p>
+        </div>
+        <div>
+          <h5>Solución</h5>
+          <p>El estadístico carga desde el celular o la tablet al costado de la cancha: toca al jugador y después la jugada, sin escribir nada. El público ve el marcador, la planilla y los líderes en tiempo real, sin cuenta. La organización administra equipos, fixture, listas de buena fe y reglamento.</p>
+        </div>
+        <div class="case-result">
+          <h5>Resultado</h5>
+          <p>En producción y con equipos ya inscriptos: el torneo arranca el 5 de enero de 2027. Cada toque del estadístico llega a las pantallas del público en menos de un segundo. <a href="https://torneo-comercial.web.app" target="_blank" rel="noopener">Ver el sitio del torneo</a>.</p>
+          <p class="case-stack">React 19 · TypeScript · Firebase · Tiempo real</p>
+        </div>
+      </div>
+      <details class="case-tech">
+        <summary>Decisiones técnicas <span>(6)</span></summary>
+        <ul>
+          <li>Las jugadas se registran sin borrar nunca: una corrección anula la jugada y revierte las estadísticas, y queda el rastro.</li>
+          <li>Las reglas de la base solo aceptan un marcador que esté respaldado por la jugada que lo movió: no se puede tocar el resultado a mano.</li>
+          <li>La carga sigue funcionando si se corta la señal en el gimnasio y se sincroniza al volver.</li>
+          <li>Tres roles: administración, estadístico asignado a cada partido y público de solo lectura.</li>
+          <li>Valoración validada jugador por jugador contra la planilla oficial de un partido real.</li>
+          <li>Auditoría y pentest antes de abrir al público. 113 pruebas automáticas: 65 de lógica y 48 de reglas de seguridad contra emulador.</li>
+        </ul>
+      </details>
+    </article>
+
+    <article class="case" id="caso-procesos">
+      <header>
+        <span class="case-tag">Automatización</span>
+        <h4>Procesos autónomos 24/7 que una persona puede tomar a mano en un click</h4>
+      </header>
+      <figure class="shots">
+        <a class="shot shot-main" href="img/bots-panel.webp" style="--shot-pos: 50% 10%"><img src="img/bots-panel.webp" alt="Tablero de operación de la flota de procesos: estado de cada uno, resultado acumulado, órdenes manuales y modo automático" loading="lazy" width="1474" height="964"></a>
+      </figure>
+      <div class="case-grid">
+        <div>
+          <h5>Problema</h5>
+          <p>Dejar procesos que toman decisiones solos corriendo día y noche sin perder el control: saber en todo momento qué está haciendo cada uno, poder intervenir sin apagarlos y que un error no se repita en loop.</p>
+        </div>
+        <div>
+          <h5>Solución</h5>
+          <p>Ocho procesos que siguen una regla fija sobre cuatro activos, en dos modalidades, ejecutados por una tarea programada cada 4 horas en un entorno de prueba del exchange. Un tablero único se regenera solo cada 5 minutos y desde ahí se toma cualquier proceso a mano y se lo devuelve al automático. Cada evento llega por Telegram.</p>
+        </div>
+        <div class="case-result">
+          <h5>Resultado</h5>
+          <p>Corriendo desde agosto de 2026, con cada decisión registrada en un diario por proceso. El tablero solo se abre desde la red privada, por túnel seguro.</p>
+          <p class="case-stack">Python · ccxt · Flask · Telegram · Tailscale</p>
+        </div>
+      </div>
+      <details class="case-tech">
+        <summary>Decisiones técnicas <span>(5)</span></summary>
+        <ul>
+          <li>Regla validada antes de correr: parámetros fijos sin optimizar, con comisiones y deslizamiento incluidos, probada en un tramo de datos que no se usó para elegirla y comparada contra no hacer nada.</li>
+          <li>Control manual sin apagar nada: una orden desde el tablero marca el proceso como manual y el automático deja de pisarlo hasta que se lo devuelve. Un bloqueo evita que un doble click mande dos órdenes.</li>
+          <li>Después de un corte de pérdidas, el proceso queda bloqueado hasta que la señal se da vuelta: no reentra en el mismo error.</li>
+          <li>El tablero avisa cuando un dato tiene más de 15 minutos, para no decidir con información vieja.</li>
+          <li>Un mismo código por modalidad, parametrizado por activo: un cambio llega a los ocho procesos sin duplicar nada.</li>
+        </ul>
+      </details>
+    </article>
+
+    <article class="case" id="caso-gato">
+      <header>
+        <span class="case-tag">Sitio comercial</span>
+        <h4>Gato Tuerto: el sitio de un restobar que carga en dos segundos</h4>
+      </header>
+      <div class="case-grid">
+        <div>
+          <h5>Problema</h5>
+          <p>Quien busca dónde comer decide desde el celular y en segundos. El restobar necesitaba un sitio que mostrara la carta, el lugar y cómo escribirles antes de que esa persona siguiera de largo.</p>
+        </div>
+        <div>
+          <h5>Solución</h5>
           <p>Un sitio de una página con la carta real, fotos de los platos, galería del local y contacto directo por teléfono y WhatsApp, pensado primero para el celular.</p>
         </div>
-        <div>
-          <h4>Decisiones técnicas</h4>
-          <ul>
-            <li>Páginas prerenderizadas en el build: el contenido llega armado, sin esperar a JavaScript.</li>
-            <li>Fotos convertidas a WebP en el build y fuentes alojadas en el propio sitio: ningún tercero se carga al abrir la página.</li>
-            <li>Auditoría completa adaptada a un sitio estático, con cada corrección verificada en producción.</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Resultado</h4>
+        <div class="case-result">
+          <h5>Resultado</h5>
           <p>Después de la auditoría, el tiempo hasta ver el contenido principal bajó de 4,0 a 2,0 segundos, el puntaje de rendimiento pasó de 82 a 96 y el peso de la página se redujo a la mitad. <a href="https://gato-tuerto.vercel.app" target="_blank" rel="noopener">Ver el sitio</a>.</p>
           <p class="case-stack">React 19 · Vite · Prerender</p>
         </div>
       </div>
+      <details class="case-tech">
+        <summary>Decisiones técnicas <span>(3)</span></summary>
+        <ul>
+          <li>Páginas prerenderizadas en el build: el contenido llega armado, sin esperar a JavaScript.</li>
+          <li>Fotos convertidas a WebP en el build y fuentes alojadas en el propio sitio: ningún tercero se carga al abrir la página.</li>
+          <li>Auditoría completa adaptada a un sitio estático, con cada corrección verificada en producción.</li>
+        </ul>
+      </details>
     </article>
   </section>
 
@@ -421,7 +451,7 @@
       <details><summary>¿De quién es el código?</summary><p>Del cliente. Se entrega en un repositorio a su nombre, con documentación para que cualquier otro desarrollador pueda continuarlo.</p></details>
       <details><summary>¿Dónde quedan alojados los datos?</summary><p>En la infraestructura que el cliente elija o en la que recomendemos, siempre a nombre del cliente y con acceso propio. Datos sensibles del personal cifrados; auditoría de quién accedió a qué.</p></details>
       <details><summary>¿Qué pasa si cambia el alcance?</summary><p>Se documenta el cambio, se cotiza aparte y se agrega como hito. Nada se cobra sin acuerdo previo por escrito.</p></details>
-      <details><summary>¿Qué plazos manejo?</summary><p>Un diagnóstico, dos semanas. Un módulo acotado, de 4 a 8 semanas. Una plataforma completa se planifica por etapas de 6 a 8 semanas cada una.</p></details>
+      <details><summary>¿Qué plazos manejan?</summary><p>Un diagnóstico, dos semanas. Un módulo acotado, de 4 a 8 semanas. Una plataforma completa se planifica por etapas de 6 a 8 semanas cada una.</p></details>
       <details><summary>¿Qué pasa después de la entrega?</summary><p>60 días de garantía incluidos. Después, soporte mensual opcional o traspaso a tu equipo.</p></details>
     </div>
   </section>
@@ -431,11 +461,11 @@
     <div class="principles">
       <div>
         <h3>Primero el dominio</h3>
-        <p>Antes de diseñar una pantalla entendemos el procedimiento real: quién lo hace, dónde, con qué conexión y qué pasa si falla. El software se adapta a la operación, no al reves.</p>
+        <p>Antes de diseñar una pantalla entendemos el procedimiento real: quién lo hace, dónde, con qué conexión y qué pasa si falla. El software se adapta a la operación, no al revés.</p>
       </div>
       <div>
         <h3>Offline es la regla, no la excepción</h3>
-        <p>En Argentina la señal se corta. Todo módulo que se usa en campo guarda local, encola y sincroniza. El usuario ve en que estado esta.</p>
+        <p>En Argentina la señal se corta. Todo módulo que se usa en campo guarda local, encola y sincroniza. El usuario ve en qué estado está.</p>
       </div>
       <div>
         <h3>Permisos por rol y alcance</h3>
@@ -474,7 +504,7 @@
       <div class="demo-toolbar">
         <div class="net-status">
           <span class="dot" id="netDot"></span>
-          <span id="netLabel">Conectado</span>
+          <span id="netLabel" role="status">Conectado</span>
           <span class="pending" id="pendingLabel"></span>
         </div>
         <div class="demo-toolbar-actions">
@@ -499,11 +529,11 @@
     </p>
     <noscript>
       <p class="demo-noscript">Esta demo necesita JavaScript activado en el navegador para funcionar. Así se ve el libro de actas real:</p>
-      <img class="demo-noscript-shot" src="img/cyrano-actas.webp" alt="Libro de actas por objetivo: toma y entrega de servicio, incidentes, exportación a PDF">
+      <img class="demo-noscript-shot" src="img/cyrano-actas.webp" alt="Libro de actas por objetivo: toma y entrega de servicio, incidentes, exportación a PDF" width="1442" height="910">
     </noscript>
     <div class="demo">
       <div class="demo-toolbar">
-        <div class="net-status"><span class="dot" id="chainDot"></span><span id="chainLabel">Cadena íntegra</span></div>
+        <div class="net-status"><span class="dot" id="chainDot"></span><span id="chainLabel" role="status">Cadena íntegra</span></div>
         <div class="demo-toolbar-actions">
           <button class="btn btn-ghost btn-sm" id="tamper" type="button">Alterar el acta 2</button>
           <button class="btn btn-ghost btn-sm" id="restore" type="button" hidden>Restaurar</button>
@@ -520,13 +550,13 @@
     <noscript><p class="demo-noscript">Esta demo necesita JavaScript activado en el navegador para funcionar.</p></noscript>
     <div class="demo">
       <div class="demo-toolbar">
-        <div class="roles" id="roles">
+        <div class="roles" id="roles" role="group" aria-label="Perfil">
           <button type="button" data-role="vigilador" class="sel">Vigilador</button>
           <button type="button" data-role="supervisor">Supervisor</button>
           <button type="button" data-role="gerencia">Gerencia</button>
           <button type="button" data-role="cliente">Cliente</button>
         </div>
-        <span class="scope" id="scope"></span>
+        <span class="scope" id="scope" role="status"></span>
       </div>
       <div class="rbac">
         <table id="rbacTable"></table>
@@ -569,11 +599,11 @@
 
   <section id="tecnico" class="section">
     <h2>Para equipos técnicos</h2>
-    <p class="section-intro">Si evaluas el perfil desde ingeniería, esto es lo qué vas a encontrar.</p>
+    <p class="section-intro">Si evaluás el perfil desde ingeniería, esto es lo que vas a encontrar.</p>
     <div class="tech-grid">
       <div>
         <h3>Front</h3>
-        <p>React 19, Vite, PWA (service worker, IndexedDB, cola de sincronización), CSS con tokens, sin frameworks de UI.</p>
+        <p>React 19, TypeScript, Vite, PWA (service worker, IndexedDB, cola de sincronización) y un sistema de diseño con tokens por producto.</p>
       </div>
       <div>
         <h3>Back</h3>
@@ -586,7 +616,7 @@
       <div>
         <h3>Código público</h3>
         <p>
-          <a href="https://github.com/Barret-Code-Agency/Cracks-Backend" target="_blank" rel="noopener">API de mensajeria</a> (Node, MongoDB, Jest) ·
+          <a href="https://github.com/Barret-Code-Agency/Cracks-Backend" target="_blank" rel="noopener">API de mensajería</a> (Node, MongoDB, Jest) ·
           <a href="https://github.com/Barret-Code-Agency/Kia_Extensiones" target="_blank" rel="noopener">turnos con MercadoPago</a> ·
           <a href="https://github.com/Barret-Code-Agency" target="_blank" rel="noopener">todos los repositorios</a>
         </p>

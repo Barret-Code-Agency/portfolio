@@ -55,7 +55,7 @@
 
   list.innerHTML = ITEMS.map((it) => `<li data-item="${it.id}">
       <div><span class="item-name">${it.name}</span><span class="item-state"></span></div>
-      <div class="choice">
+      <div class="choice" role="group" aria-label="${it.name}">
         <button type="button" data-id="${it.id}" data-v="ok">OK</button>
         <button type="button" data-id="${it.id}" data-v="falla">Falla</button>
       </div>
@@ -69,8 +69,11 @@
       const st = row.querySelector(".item-state");
       st.textContent = !r ? "Sin revisar" : queued ? "Guardado en el dispositivo, pendiente de subir" : "Sincronizado con el servidor";
       st.className = "item-state " + (!r ? "" : queued ? "pending" : "ok");
-      row.querySelector('[data-v="ok"]').className = r === "ok" ? "sel-ok" : "";
-      row.querySelector('[data-v="falla"]').className = r === "falla" ? "sel-falla" : "";
+      for (const v of ["ok", "falla"]) {
+        const b = row.querySelector(`[data-v="${v}"]`);
+        b.className = r === v ? `sel-${v}` : "";
+        b.setAttribute("aria-pressed", String(r === v));
+      }
     }
   };
 
@@ -234,13 +237,16 @@
   const cell = (r, c) => c === "est" ? `<span class="est ${r.est}">${r.est}</span>` : c === "hs" ? r.hs.toFixed(2) : r[c];
   const render = (role) => {
     const R = ROLES[role], rows = ROWS.filter(R.filter);
-    table.innerHTML = `<thead><tr>${R.cols.map((c) => `<th>${LABEL[c]}</th>`).join("")}</tr></thead><tbody>${
+    table.innerHTML = `<thead><tr>${R.cols.map((c) => `<th scope="col">${LABEL[c]}</th>`).join("")}</tr></thead><tbody>${
       rows.map((r) => `<tr>${R.cols.map((c) => `<td>${cell(r, c)}</td>`).join("")}</tr>`).join("")}</tbody>`;
     document.getElementById("scope").textContent = `${R.scope} · ${rows.length} de ${ROWS.length} novedades`;
     document.getElementById("rbacActions").innerHTML = R.actions.length
       ? R.actions.map((a) => `<span class="btn btn-ghost btn-sm">${a}</span>`).join("")
       : `<span class="none">Solo lectura: el cliente ve el servicio, no lo opera.</span>`;
-    document.querySelectorAll("#roles button").forEach((b) => b.classList.toggle("sel", b.dataset.role === role));
+    document.querySelectorAll("#roles button").forEach((b) => {
+      b.classList.toggle("sel", b.dataset.role === role);
+      b.setAttribute("aria-pressed", String(b.dataset.role === role));
+    });
   };
   document.getElementById("roles").addEventListener("click", (e) => { const b = e.target.closest("button[data-role]"); if (b) render(b.dataset.role); });
   render("vigilador");
